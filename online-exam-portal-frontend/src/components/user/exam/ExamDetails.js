@@ -82,7 +82,7 @@ const ExamDetails = () => {
           position: "relative",
           background: colorBgContainer,
         }}>
-        Nisarg Desai ©{new Date().getFullYear()}
+        Kaushil Nagrale ©{new Date().getFullYear()}
       </Footer>
     </Layout>
   );

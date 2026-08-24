@@ -343,7 +343,7 @@ const GiveExam = () => {
       <Footer
         className="footer"
         style={{ textAlign: "center", background: colorBgContainer }}>
-        Nisarg Desai ©{new Date().getFullYear()}
+        Kaushil Nagrale ©{new Date().getFullYear()}
       </Footer>
     </Layout>
   );
